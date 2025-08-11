@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{6AD44A5D-4352-6B35-3C42-96BE2844CC22}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "ClientExample",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

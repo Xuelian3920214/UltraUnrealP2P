@@ -1,0 +1,11 @@
+.idea/
+.vs/
+.vscode/
+Binaries/
+DerivedDataCache/
+Saved/
+Intermediate/
+x64/
+x32/
+Release/
+Debug/

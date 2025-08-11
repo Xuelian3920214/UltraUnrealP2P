@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{50de9eb9-8dc5-4c9f-9455-a627a0576bfd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Static">
+      <UniqueIdentifier>{17999f23-a60e-4c24-9f9a-97003aa1d6d3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ServerMain.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Static.cpp">
+      <Filter>Source\Static</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Static.h">
+      <Filter>Source\Static</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
